@@ -17,26 +17,37 @@ diverse, inclusive, and healthy community.
 Examples of behavior that contributes to a positive environment for our
 community include:
 
-* Demonstrating empathy and kindness toward other people
-* Being respectful of differing opinions, viewpoints, and experiences
-* Giving and gracefully accepting constructive feedback
-* Accepting responsibility and apologizing to those affected by our mistakes,
+- Demonstrating empathy and kindness toward other people
+- Being respectful of differing opinions, viewpoints, and experiences
+- Giving and gracefully accepting constructive feedback
+- Accepting responsibility and apologizing to those affected by our mistakes,
   and learning from the experience
-* Focusing on what is best not just for us as individuals, but for the
+- Focusing on what is best not just for us as individuals, but for the
   overall community
 
 Examples of unacceptable behavior include:
 
-* The use of sexualized language or imagery, and sexual attention or
+- The use of sexualized language or imagery, and sexual attention or
   advances of any kind
-* Trolling, insulting or derogatory comments, and personal or political attacks
-* Public or private harassment
-* Publishing others' private information, such as a physical or email
+- Trolling, insulting or derogatory comments, and personal or political attacks
+- Public or private harassment
+- Publishing others' private information, such as a physical or email
   address, without their explicit permission
-* Sharing copyrighted ROM files, discussing how to pirate ROMs, posting links
-  to file downloads, or any other discussions about copyrighted ROMs
-* Other conduct which could reasonably be considered inappropriate in a
+- Piracy of any kind (see [Piracy](#piracy) below)
+- Other conduct which could reasonably be considered inappropriate in a
   professional setting
+
+### Piracy
+
+We have zero tolerance for piracy. In any community space, you may not:
+
+- Request, share, or link to copyrighted ROMs, BIOS, firmware, or decryption
+  keys
+- Explain or hint at how or where to obtain them
+- Post screenshots, logs, or file listings that show or name pirated sources
+
+Moderators remove these posts and may ban the author on the first offense,
+skipping the steps in the Enforcement Guidelines below.
 
 ## Enforcement Responsibilities
 
@@ -52,8 +63,10 @@ decisions when appropriate.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces, and also applies when
-an individual is officially representing the community in public spaces.
+This Code of Conduct applies within all community spaces, including GitHub
+issues, pull requests, and discussions, the Discord server, the subreddit, and
+any other channel run by the project. It also applies when an individual is
+officially representing the community in public spaces.
 Examples of representing our community include using an official e-mail address,
 posting via an official social media account, or acting as an appointed
 representative at an online or offline event.
@@ -108,7 +121,7 @@ Violating these terms may lead to a permanent ban.
 ### 4. Permanent Ban
 
 **Community Impact**: Demonstrating a pattern of violation of community
-standards, including sustained inappropriate behavior,  harassment of an
+standards, including sustained inappropriate behavior, harassment of an
 individual, or aggression toward or disparagement of classes of individuals.
 
 **Consequence**: A permanent ban from any sort of public interaction within
